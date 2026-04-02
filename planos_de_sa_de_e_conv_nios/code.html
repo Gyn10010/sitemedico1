@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Planos de Saúde e Reembolso | Dr. Matheus Barbosa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed-dim": "#76d6d5",
+              "surface-bright": "#faf9f6",
+              "primary-fixed": "#d3e4ff",
+              "on-tertiary-fixed-variant": "#7c2e19",
+              "secondary-container": "#90efef",
+              "outline": "#727781",
+              "on-secondary-container": "#006e6e",
+              "surface-container-highest": "#e3e2e0",
+              "surface-dim": "#dbdad7",
+              "surface": "#faf9f6",
+              "on-error-container": "#93000a",
+              "secondary-fixed": "#93f2f2",
+              "inverse-primary": "#a3c9ff",
+              "surface-container": "#efeeeb",
+              "inverse-surface": "#2f312f",
+              "on-primary-fixed": "#001c38",
+              "tertiary-container": "#80301b",
+              "tertiary": "#611a07",
+              "on-tertiary": "#ffffff",
+              "on-error": "#ffffff",
+              "on-background": "#1a1c1a",
+              "primary": "#003461",
+              "primary-fixed-dim": "#a3c9ff",
+              "on-primary": "#ffffff",
+              "outline-variant": "#c2c6d1",
+              "primary-container": "#004b87",
+              "on-tertiary-fixed": "#3c0800",
+              "on-surface": "#1a1c1a",
+              "error-container": "#ffdad6",
+              "inverse-on-surface": "#f2f1ee",
+              "on-primary-container": "#8abcff",
+              "on-secondary-fixed": "#002020",
+              "tertiary-fixed": "#ffdbd2",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed-variant": "#004f4f",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#424750",
+              "surface-container-low": "#f4f3f1",
+              "secondary": "#006a6a",
+              "on-primary-fixed-variant": "#004882",
+              "error": "#ba1a1a",
+              "surface-variant": "#e3e2e0",
+              "on-tertiary-container": "#ffa189",
+              "tertiary-fixed-dim": "#ffb4a1",
+              "background": "#faf9f6",
+              "surface-tint": "#27609d",
+              "surface-container-high": "#e9e8e5"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .editorial-shadow {
+        box-shadow: 0 20px 40px rgba(0, 52, 97, 0.06);
+      }
+      .glass-nav {
+        background: rgba(250, 249, 246, 0.8);
+        backdrop-filter: blur(20px);
+      }
+      .primary-gradient {
+        background: linear-gradient(135deg, #003461 0%, #004b87 100%);
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#faf9f6]/80 dark:bg-[#1a1c1a]/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="max-w-7xl mx-auto px-8 flex justify-between items-center h-20">
+<div class="text-2xl font-bold text-[#003461] dark:text-[#faf9f6] tracking-tighter font-headline">
+                Clínica Editorial
+            </div>
+<div class="hidden md:flex items-center gap-8 font-['Manrope'] font-semibold tracking-tight">
+<a class="text-[#1a1c1a] dark:text-[#faf9f6] opacity-70 hover:opacity-100 transition-colors duration-300" href="#">Home</a>
+<a class="text-[#1a1c1a] dark:text-[#faf9f6] opacity-70 hover:opacity-100 transition-colors duration-300" href="#">Sobre</a>
+<a class="text-[#1a1c1a] dark:text-[#faf9f6] opacity-70 hover:opacity-100 transition-colors duration-300" href="#">Procedimentos</a>
+<a class="text-[#004B87] dark:text-[#4da3ff] border-b-2 border-[#004B87] pb-1" href="#">Agendamentos</a>
+<a class="text-[#1a1c1a] dark:text-[#faf9f6] opacity-70 hover:opacity-100 transition-colors duration-300" href="#">Contato</a>
+</div>
+<button class="primary-gradient text-white px-6 py-2.5 rounded-xl font-headline font-semibold text-sm scale-95 active:scale-90 transition-transform">
+                Marcar Consulta
+            </button>
+</div>
+<div class="bg-[#f4f3f1] dark:bg-[#2a2c2a] h-[1px] w-full"></div>
+</nav>
+<main class="pt-32 pb-24">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7">
+<span class="text-xs font-bold tracking-[0.1em] text-primary mb-4 block font-label uppercase">SISTEMA DE ATENDIMENTO</span>
+<h1 class="text-5xl md:text-6xl font-headline font-extrabold text-on-surface tracking-tight mb-6 leading-tight">
+                        Cuidado de excelência acessível ao seu <span class="text-primary italic">convênio</span>.
+                    </h1>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-8 max-w-xl">
+                        Dr. Matheus Barbosa atua com os principais planos de saúde do país e oferece um suporte completo para o sistema de livre escolha (reembolso), garantindo sua tranquilidade e foco total na saúde.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="primary-gradient text-on-primary px-8 py-4 rounded-xl font-headline font-bold flex items-center gap-2 editorial-shadow transition-all hover:opacity-90 active:scale-95">
+                            Verificar cobertura <span class="material-symbols-outlined" style="font-size: 20px;">arrow_forward</span>
+</button>
+<button class="bg-surface-container-low text-primary px-8 py-4 rounded-xl font-headline font-bold hover:bg-surface-container-high transition-colors">
+                            Falar com equipe
+                        </button>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] rounded-[2rem] overflow-hidden editorial-shadow">
+<img class="w-full h-full object-cover" data-alt="Modern high-end medical office interior with soft natural lighting, elegant wooden furniture, and a professional peaceful atmosphere for patients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdsCa8fpfAWvj7sDl6d9m8hpdIl7YLm-lrtlb3W7IwLf506fnkdZmkqwpU3kxH2E0ShC62ga04jzKc44hVjoUAjEsuZ9JGQ9xoZRcEaSonhRmZIszkOw6qhCeBNyr2j5kMdMCCxa_ihOG-OY8fezpOhF1gYBfXcnWOThlcNEQgiFGaNZ8u4rpKeaw9K32azrSCLI_TUj58Xse-9V_-fEai2cdH3Zk-HZ1UAnuCgZZeqz3DvgjRsWgUMR3AFL5nOEmFGFjdwCHXvJIO"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-secondary-container p-6 rounded-2xl editorial-shadow max-w-[200px]">
+<span class="material-symbols-outlined text-on-secondary-container text-3xl mb-2" data-weight="fill">verified_user</span>
+<p class="text-sm font-bold text-on-secondary-container leading-tight">Atendimento Premium Credenciado</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Convênios -->
+<section class="max-w-7xl mx-auto px-8 mb-32">
+<div class="mb-12">
+<h2 class="text-3xl font-headline font-bold text-primary mb-4">Principais Parceiros</h2>
+<div class="w-12 h-1 bg-secondary rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Bradesco -->
+<div class="bg-surface-container-lowest p-8 rounded-xl editorial-shadow border border-outline-variant/10 flex flex-col items-center justify-center text-center group hover:-translate-y-1 transition-transform duration-300">
+<div class="w-16 h-16 bg-surface-container mb-6 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">corporate_fare</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-2">Bradesco Saúde</h3>
+<p class="text-sm text-on-surface-variant">Rede referenciada e planos empresariais premium.</p>
+</div>
+<!-- SulAmérica -->
+<div class="bg-surface-container-lowest p-8 rounded-xl editorial-shadow border border-outline-variant/10 flex flex-col items-center justify-center text-center group hover:-translate-y-1 transition-transform duration-300">
+<div class="w-16 h-16 bg-surface-container mb-6 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">medical_services</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-2">SulAmérica</h3>
+<p class="text-sm text-on-surface-variant">Atendimento para toda a linha de seguros saúde.</p>
+</div>
+<!-- Unimed -->
+<div class="bg-surface-container-lowest p-8 rounded-xl editorial-shadow border border-outline-variant/10 flex flex-col items-center justify-center text-center group hover:-translate-y-1 transition-transform duration-300">
+<div class="w-16 h-16 bg-surface-container mb-6 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">health_and_safety</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-2">Unimed</h3>
+<p class="text-sm text-on-surface-variant">Abrangência nacional e planos locais específicos.</p>
+</div>
+<!-- Porto Seguro -->
+<div class="bg-surface-container-lowest p-8 rounded-xl editorial-shadow border border-outline-variant/10 flex flex-col items-center justify-center text-center group hover:-translate-y-1 transition-transform duration-300">
+<div class="w-16 h-16 bg-surface-container mb-6 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">shield_moon</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-2">Porto Seguro</h3>
+<p class="text-sm text-on-surface-variant">Atendimento agilizado para segurados Porto.</p>
+</div>
+</div>
+<div class="mt-8 bg-surface-container-low p-6 rounded-xl flex items-center justify-center gap-4">
+<span class="text-on-surface-variant text-sm font-medium italic">Possui outro plano? Atendemos diversos outros através do sistema de reembolso.</span>
+</div>
+</section>
+<!-- Reembolso Section (Asymmetric Editorial Layout) -->
+<section class="max-w-7xl mx-auto px-8">
+<div class="bg-secondary-container/20 rounded-[2.5rem] p-8 md:p-16 relative overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 relative z-10">
+<div>
+<span class="text-xs font-bold tracking-widest text-secondary mb-4 block font-label uppercase">LIVRE ESCOLHA</span>
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-6">Entenda como funciona o Reembolso Médico</h2>
+<p class="text-on-surface-variant mb-10 leading-relaxed text-lg">
+                            O sistema de reembolso permite que você escolha o profissional de sua confiança, independentemente de ele estar ou não na lista oficial do seu plano. Nossa equipe cuida de toda a parte burocrática para você.
+                        </p>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex shrink-0 items-center justify-center editorial-shadow">
+<span class="material-symbols-outlined text-secondary">request_quote</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface mb-1">Transparência Total</h4>
+<p class="text-sm text-on-surface-variant">Fornecemos todos os documentos e códigos necessários para que você saiba exatamente o valor a ser ressarcido.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex shrink-0 items-center justify-center editorial-shadow">
+<span class="material-symbols-outlined text-secondary">support_agent</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface mb-1">Assessoria Dedicada</h4>
+<p class="text-sm text-on-surface-variant">Nossa recepção auxilia no preenchimento dos formulários e no acompanhamento do processo junto à operadora.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex shrink-0 items-center justify-center editorial-shadow">
+<span class="material-symbols-outlined text-secondary">history_edu</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-on-surface mb-1">Sem Burocracia</h4>
+<p class="text-sm text-on-surface-variant">Relatórios médicos detalhados e notas fiscais emitidas instantaneamente após a consulta ou procedimento.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-center">
+<div class="bg-surface-container-lowest p-8 rounded-2xl editorial-shadow relative">
+<h3 class="font-headline font-bold text-2xl text-primary mb-6">Passo a Passo</h3>
+<div class="space-y-6">
+<div class="flex items-center gap-4 border-l-2 border-secondary/20 pl-4 py-1">
+<span class="font-headline font-extrabold text-secondary text-2xl">01</span>
+<span class="text-on-surface-variant font-medium">Você realiza a consulta ou procedimento com o Dr. Matheus.</span>
+</div>
+<div class="flex items-center gap-4 border-l-2 border-secondary/20 pl-4 py-1">
+<span class="font-headline font-extrabold text-secondary text-2xl">02</span>
+<span class="text-on-surface-variant font-medium">Nossa equipe emite a Nota Fiscal e o Relatório Médico.</span>
+</div>
+<div class="flex items-center gap-4 border-l-2 border-secondary/20 pl-4 py-1">
+<span class="font-headline font-extrabold text-secondary text-2xl">03</span>
+<span class="text-on-surface-variant font-medium">Você envia a documentação via app do seu convênio.</span>
+</div>
+<div class="flex items-center gap-4 border-l-2 border-secondary/20 pl-4 py-1">
+<span class="font-headline font-extrabold text-secondary text-2xl">04</span>
+<span class="text-on-surface-variant font-medium">O convênio deposita o valor diretamente em sua conta.</span>
+</div>
+</div>
+<div class="mt-10 p-4 bg-primary/5 rounded-lg border border-primary/10">
+<p class="text-xs text-primary font-semibold flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-size: 16px;">info</span>
+                                    DICA: Solicite uma prévia de reembolso ao seu plano antes da consulta.
+                                </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative element -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full -mr-32 -mt-32 blur-3xl"></div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-7xl mx-auto px-8 mt-32 text-center">
+<div class="max-w-2xl mx-auto">
+<h2 class="text-3xl font-headline font-bold mb-6">Dúvidas sobre o seu plano?</h2>
+<p class="text-on-surface-variant mb-10">Entre em contato conosco e informe o seu convênio e categoria. Nossa equipe verificará as condições para você em instantes.</p>
+<a class="inline-flex items-center gap-3 bg-[#25D366] text-white px-10 py-5 rounded-full font-headline font-extrabold text-lg hover:brightness-105 transition-all editorial-shadow" href="https://wa.me/5500000000000">
+<span class="material-symbols-outlined">chat</span>
+                    Consultar via WhatsApp
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f4f3f1] dark:bg-[#121412] w-full py-12 border-t border-[#c2c6d1]/15">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 font-['Inter'] text-sm leading-relaxed">
+<div class="space-y-4">
+<div class="text-lg font-bold text-[#003461] dark:text-[#faf9f6]">Clínica Editorial</div>
+<p class="text-[#1a1c1a]/60 dark:text-[#faf9f6]/60">Excelência cirúrgica e atendimento humanizado com foco no bem-estar do paciente.</p>
+</div>
+<div>
+<h4 class="font-bold text-[#003461] dark:text-[#faf9f6] mb-4">Links Rápidos</h4>
+<ul class="space-y-2">
+<li><a class="text-[#1a1c1a]/60 dark:text-[#faf9f6]/60 hover:text-[#004B87] dark:hover:text-[#4da3ff] underline-offset-4 hover:underline transition-all duration-200" href="#">Políticas de Privacidade</a></li>
+<li><a class="text-[#1a1c1a]/60 dark:text-[#faf9f6]/60 hover:text-[#004B87] dark:hover:text-[#4da3ff] underline-offset-4 hover:underline transition-all duration-200" href="#">Termos de Serviço</a></li>
+<li><a class="font-bold text-[#004B87] transition-all duration-200" href="#">Planos de Saúde</a></li>
+<li><a class="text-[#1a1c1a]/60 dark:text-[#faf9f6]/60 hover:text-[#004B87] dark:hover:text-[#4da3ff] underline-offset-4 hover:underline transition-all duration-200" href="#">Info do Conselho Médico</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-[#003461] dark:text-[#faf9f6] mb-4">Atendimento</h4>
+<p class="text-[#1a1c1a]/60 dark:text-[#faf9f6]/60">Segunda à Sexta: 08h - 20h<br/>Sábados: 09h - 13h</p>
+</div>
+<div>
+<h4 class="font-bold text-[#003461] dark:text-[#faf9f6] mb-4">Localização</h4>
+<p class="text-[#1a1c1a]/60 dark:text-[#faf9f6]/60">Av. Paulista, 1000 - Bela Vista<br/>São Paulo, SP</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-12 pt-8 border-t border-outline-variant/10 text-center text-[#1a1c1a]/40 text-xs">
+            © 2024 Clínica Editorial. Todos os direitos reservados.
+        </div>
+</footer>
+</body></html>

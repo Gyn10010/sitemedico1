@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Procedimentos e Saúde Digestiva | Dr. Matheus Barbosa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface": "#faf9f6",
+              "surface-container": "#efeeeb",
+              "surface-bright": "#faf9f6",
+              "error-container": "#ffdad6",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#ffb4a1",
+              "error": "#ba1a1a",
+              "on-tertiary-container": "#ffa189",
+              "surface-container-low": "#f4f3f1",
+              "on-background": "#1a1c1a",
+              "inverse-on-surface": "#f2f1ee",
+              "tertiary-container": "#80301b",
+              "on-primary": "#ffffff",
+              "surface-dim": "#dbdad7",
+              "tertiary": "#611a07",
+              "on-secondary-container": "#006e6e",
+              "on-tertiary-fixed-variant": "#7c2e19",
+              "on-tertiary-fixed": "#3c0800",
+              "on-surface-variant": "#424750",
+              "outline": "#727781",
+              "background": "#faf9f6",
+              "primary-fixed": "#d3e4ff",
+              "surface-tint": "#27609d",
+              "secondary": "#006a6a",
+              "on-primary-container": "#8abcff",
+              "on-surface": "#1a1c1a",
+              "on-secondary-fixed-variant": "#004f4f",
+              "on-secondary": "#ffffff",
+              "surface-variant": "#e3e2e0",
+              "secondary-container": "#90efef",
+              "secondary-fixed": "#93f2f2",
+              "inverse-surface": "#2f312f",
+              "on-primary-fixed-variant": "#004882",
+              "on-secondary-fixed": "#002020",
+              "secondary-fixed-dim": "#76d6d5",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#a3c9ff",
+              "surface-container-highest": "#e3e2e0",
+              "surface-container-high": "#e9e8e5",
+              "on-primary-fixed": "#001c38",
+              "inverse-primary": "#a3c9ff",
+              "primary-container": "#004b87",
+              "primary": "#003461",
+              "outline-variant": "#c2c6d1",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "tertiary-fixed": "#ffdbd2"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-effect {
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .asymmetric-shape {
+        clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#faf9f6]/80 dark:bg-[#1a1c1a]/80 backdrop-blur-md shadow-[0_20px_40px_rgba(0,52,97,0.06)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<a class="text-xl font-bold tracking-tighter text-[#003461] dark:text-[#f4f3f1] font-headline" href="#">Dr. Matheus Barbosa</a>
+<div class="hidden md:flex items-center space-x-8 font-manrope text-sm font-semibold tracking-tight">
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-80 hover:text-[#004b87] transition-colors duration-300" href="#">Início</a>
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-80 hover:text-[#004b87] transition-colors duration-300" href="#">Sobre</a>
+<a class="text-[#004b87] border-b-2 border-[#004b87] pb-1 transition-colors duration-300" href="#">Procedimentos</a>
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-80 hover:text-[#004b87] transition-colors duration-300" href="#">Agendamentos</a>
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-80 hover:text-[#004b87] transition-colors duration-300" href="#">Contato</a>
+</div>
+<button class="bg-gradient-to-br from-[#003461] to-[#004b87] text-white px-6 py-2.5 rounded-xl text-sm font-semibold scale-95 active:scale-90 transition-transform shadow-lg">
+                Agendar Consulta
+            </button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section: Editorial Style -->
+<section class="relative px-8 py-20 overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<span class="font-label text-xs tracking-[0.2em] text-secondary font-bold mb-4 block uppercase">Expertise &amp; Inovação</span>
+<h1 class="font-headline text-5xl md:text-6xl font-extrabold text-primary leading-tight mb-6 tracking-tight">
+                        Soluções Cirúrgicas <br/><span class="text-secondary-fixed-dim">Avançadas</span> para sua Saúde.
+                    </h1>
+<p class="text-body-lg text-on-surface-variant leading-relaxed max-w-lg mb-8">
+                        Especialista em procedimentos minimamente invasivos que priorizam a recuperação do paciente e o bem-estar digestivo a longo prazo por meio de técnicas robóticas e laparoscópicas de última geração.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-xl font-semibold shadow-lg hover:shadow-primary/20 transition-all flex items-center gap-2">
+                            Explorar Procedimentos
+                            <span class="material-symbols-outlined text-sm">arrow_downward</span>
+</button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl"></div>
+<div class="relative rounded-2xl overflow-hidden shadow-2xl asymmetric-shape">
+<img alt="Cirurgia Robótica de Alta Precisão" class="w-full h-[500px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmzhkZVplRC-K_-GmcdO3YR5TVPBQKm2nzBPX6BKaorHYqWkfMZHqfb-xZ1pTL-m_BJ1_2idsMHfPSo7vAgW0DbsM7gfHWzTimRFZMCkxcYrbW5uc_QI-OoAULRLh_MDAaL2CFnw1i-pl85yhJ8D-mV_RUnTG4hAI-VLI0QSOTd6aRMyB0OHTyiQDpnyyfJmnJxcs03vc2IfSI6l4ic_DtUOejXL7kOm_A_B7vsqfi2lV7aGuGpSQaoCFPGPuGfyLjtEkG5gm2WC_k"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-surface-container-lowest p-6 rounded-xl shadow-xl max-w-[240px]">
+<p class="font-headline text-primary font-bold text-lg mb-1">Precisão em Primeiro Lugar</p>
+<p class="text-xs text-on-surface-variant">Técnicas minimamente invasivas reduzem o tempo de recuperação em até 60% comparado aos métodos tradicionais.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Common Digestive Issues: Bento Grid -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-16">
+<h2 class="font-headline text-3xl font-bold text-primary mb-4">Entendendo a Saúde Digestiva</h2>
+<p class="text-on-surface-variant max-w-2xl">Condições gastrointestinais comuns exigem diagnóstico especializado e estratégias de intervenção personalizadas.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Bento Item 1 -->
+<div class="md:col-span-2 bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant/10 flex flex-col md:flex-row gap-8">
+<div class="flex-1">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="stomach">gastroenterology</span>
+<h3 class="font-headline text-xl font-bold mb-3">Refluxo e Distúrbios Esofágicos</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Azia persistente e DRGE podem levar a complicações sérias se não tratadas. Nossa abordagem foca no manejo do estilo de vida e na correção cirúrgica avançada quando necessário.</p>
+</div>
+<div class="w-full md:w-48 h-48 rounded-lg overflow-hidden shrink-0">
+<img alt="Saúde Digestiva" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQOVYqCSy9L_aN824-uMMK8zqjsQThyfjRcL1d2iXJIvCgtX771r2rUO7T9pGne5qhKAEz0cmaaSQe6sr0iyKabj39WYHYc1wxRS2Gly7iDIzZeyypVy-LvDzmFAWjfVdI-HIvJPdju3t_mMipdL3FWua0sdiYHnWtZM3wyXp5q82TZlrBqg8uTDLrhjMCYL1kx7bCPkGSqrX1PnVZ_m0GjWWauI8v9_b3tFnNILjkI4AIJrKoUKMmuL5uR-lSDNlWbiw4d1UBFdjK"/>
+</div>
+</div>
+<!-- Bento Item 2 -->
+<div class="bg-primary p-8 rounded-xl text-on-primary">
+<span class="material-symbols-outlined text-on-primary-container text-4xl mb-4" data-icon="warning">warning</span>
+<h3 class="font-headline text-xl font-bold mb-3">Hérnias Abdominais</h3>
+<p class="text-sm opacity-90 leading-relaxed mb-6">O reparo imediato de hérnias inguinais, umbilicais ou incisionais é crítico para prevenir a obstrução ou o estrangulamento intestinal.</p>
+<a class="text-secondary-fixed-dim font-semibold text-xs uppercase tracking-widest flex items-center gap-2" href="#">
+                            Sintomas <span class="material-symbols-outlined text-sm">trending_flat</span>
+</a>
+</div>
+<!-- Bento Item 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="emergency">emergency</span>
+<h3 class="font-headline text-xl font-bold mb-3">Problemas de Vesícula</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Pedras na vesícula podem causar dor severa e inflamação. A colecistectomia laparoscópica é o nosso padrão ouro para o tratamento.</p>
+</div>
+<!-- Bento Item 4 -->
+<div class="md:col-span-2 bg-secondary-container/20 p-8 rounded-xl flex items-center justify-between">
+<div class="max-w-md">
+<h3 class="font-headline text-xl font-bold text-primary mb-2">Detecção Precoce Salva Vidas</h3>
+<p class="text-sm text-on-surface-variant">Colonoscopias e endoscopias digestivas altas são ferramentas essenciais para prevenir cânceres colorretais e monitorar condições crônicas.</p>
+</div>
+<div class="hidden md:block">
+<span class="material-symbols-outlined text-6xl text-secondary opacity-40" data-icon="medical_services">medical_services</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Procedures: Featured Cards -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<span class="font-label text-xs tracking-[0.2em] text-secondary font-bold mb-4 block uppercase">Excelência Cirúrgica</span>
+<h2 class="font-headline text-4xl font-extrabold text-primary">Procedimentos Especializados</h2>
+</div>
+<div class="space-y-16">
+<!-- Procedure 1: Robotic Surgery -->
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/2 rounded-2xl overflow-hidden relative group">
+<div class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors duration-500"></div>
+<img alt="Cirurgia Robótica" class="w-full h-[400px] object-cover rounded-2xl group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL24xbY-6d9dhMY_daGBlnfiBhLG6_ihTB6NnLGBLSHVk05F6Zp6qcZFp7XQoIJmc9l6Qy-L22_WHN90yR2rDi9z-OFusXKaAG84dtr3w3HcroMnomceyWrawNVeIUJ2RbhYDKaPzPE_caoPT-_Z-KUpe3Kg-2T_C39fMT9NTpzvw1a2A1ASkc3eSoGWMb6_0LVaBlE3GQNT388Jf78y8aX2P_d3wHa2Wyex1XJIXmbm8BbmeDFdLAF-wnFfkIUcEVljCNP29JFict"/>
+</div>
+<div class="w-full md:w-1/2 space-y-6">
+<h3 class="font-headline text-3xl font-bold text-primary">Cirurgia Robótica</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                                Utilizando o sistema cirúrgico Da Vinci, o Dr. Matheus atinge uma precisão inigualável. Esta tecnologia fornece uma visão 3D de alta definição e instrumentos articulados que podem rotacionar muito além da capacidade da mão humana.
+                            </p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm font-medium">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                    Incisões menores e cicatrizes mínimas
+                                </li>
+<li class="flex items-center gap-3 text-sm font-medium">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                    Dor pós-operatória significativamente reduzida
+                                </li>
+<li class="flex items-center gap-3 text-sm font-medium">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                    Retorno mais rápido às atividades diárias
+                                </li>
+</ul>
+</div>
+</div>
+<!-- Procedure 2: Laparoscopy -->
+<div class="flex flex-col md:flex-row-reverse gap-12 items-center">
+<div class="w-full md:w-1/2 rounded-2xl overflow-hidden relative group">
+<div class="absolute inset-0 bg-secondary/10 group-hover:bg-transparent transition-colors duration-500"></div>
+<img alt="Laparoscopia Avançada" class="w-full h-[400px] object-cover rounded-2xl group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-ZxPyt-1abFaR57pW7EQuNqpKcAv5-uEhvlcU5Nd4Xo0C0t5-a9_xqlWsBskR3gYriiuLQNjRZCxg-TmJf0pNmMuc1-9lXZBPJs8q7FjrGowVUDJxw0EO7nvNGvYyPKbZRt-9DAPUXhbDt7ByAd1K1aWfBJdBkt-e0qC8-2zhU8W2L1wVjUe04KN1KQXPef6uy1LM8qKF6eJT9JPFQlNN-weh3iHuzWX64H5VR3LHnlMhiyRZYI0BZobMnpwejb48qHUKcHhkaLcM"/>
+</div>
+<div class="w-full md:w-1/2 space-y-6">
+<h3 class="font-headline text-3xl font-bold text-primary">Laparoscopia Avançada</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                                Também conhecida como "cirurgia por vídeo", a laparoscopia permite realizar cirurgias abdominais complexas através de pequenas aberturas. Esta técnica é aplicada à maioria dos procedimentos gastrointestinais, garantindo melhores resultados e menor risco de infecção.
+                            </p>
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-secondary">
+<p class="text-sm italic text-primary">"Meu objetivo é fornecer o máximo de efeito terapêutico com o mínimo de trauma físico ao corpo do paciente."</p>
+</div>
+</div>
+</div>
+<!-- Procedure 3: Bariatric Surgery -->
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/2 rounded-2xl overflow-hidden relative group shadow-2xl">
+<img alt="Dr. Matheus Barbosa" class="w-full h-[500px] object-cover rounded-2xl group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0uh-r-PcgZ02BrCklpBkcKnOma6Ub5OrPvk4DefoC-MJoGewfoTH7ejkG5INg-jW_YSgY3z484xaMSL9T6x8xScGcBURA38x-f1QoPwHGJE-6hEigBg7oj9J4IWTlsYdp7JopgnMxL_2CoAFBoTrHi9Jw8jaUALBTFhfX69et-JeOwXhISZ3JzOo19jGKHABUOARijOEwwV7nJruVieTXCrHkQ8uXFK5JXAvCsLMQgZLdwIt6GL6YHGD6HYECrvMxZdX4LSWSuuW9g"/>
+</div>
+<div class="w-full md:w-1/2 space-y-6">
+<h3 class="font-headline text-3xl font-bold text-primary">Cirurgia Bariátrica</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                                Abordagem multidisciplinar e cirúrgica para o tratamento da obesidade severa e doenças metabólicas associadas. Utilizamos técnicas avançadas para garantir segurança e resultados sustentáveis na jornada de perda de peso.
+                            </p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm font-medium">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                    Bypass Gástrico e Gastrectomia Vertical (Sleeve)
+                                </li>
+<li class="flex items-center gap-3 text-sm font-medium">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                    Acompanhamento pré e pós-operatório completo
+                                </li>
+<li class="flex items-center gap-3 text-sm font-medium">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                    Melhora significativa de comorbidades como diabetes tipo 2
+                                </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Wellness Tips: Interactive & Visual -->
+<section class="py-24 bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline text-4xl font-bold mb-8">Bem-estar Digestivo Diário</h2>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="bg-white/10 w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary-container" data-icon="nutrition">nutrition</span>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-2">Nutrição Rica em Fibras</h4>
+<p class="text-sm opacity-80 leading-relaxed">Incorpore fibras solúveis e insolúveis para manter a motilidade regular e apoiar um microbioma intestinal saudável.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="bg-white/10 w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary-container" data-icon="water_drop">water_drop</span>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-2">Hidratação Ideal</h4>
+<p class="text-sm opacity-80 leading-relaxed">A água é essencial para o processo digestivo. Busque uma hidratação consistente ao longo do dia para evitar problemas comuns como a constipação.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="bg-white/10 w-12 h-12 rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary-container" data-icon="schedule">schedule</span>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-2">Hábitos Alimentares Conscientes</h4>
+<p class="text-sm opacity-80 leading-relaxed">Mastigar bem e comer em intervalos regulares ajuda seu sistema a processar nutrientes de forma mais eficiente.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative hidden md:block">
+<div class="aspect-square bg-white/5 rounded-full flex items-center justify-center">
+<div class="aspect-square w-3/4 bg-white/5 rounded-full flex items-center justify-center">
+<div class="aspect-square w-1/2 bg-secondary/40 rounded-full animate-pulse blur-xl"></div>
+</div>
+</div>
+<div class="absolute inset-0 flex items-center justify-center">
+<img alt="Estilo de vida saudável" class="w-64 h-64 object-cover rounded-full shadow-2xl border-4 border-on-primary/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhvK46YcIC8rVdLfWW4fS-BmpxzUC9cHMdKRwtfoj-bxQ97Q0mYPiLPiVFHVWKcOalAx7PCxJCdTpXxLQ1LxRRayH-xaOpY8ztB8A-GDz7kv9Sgho27jqF9uLQZ02t9_r6efuSpMQuypUsJ9LHvXLuZzLjRBocsdaw1CJ9t9Jc7Laxey2aJB2T4Zj21CyAJ_D0ksO5ll78yAaO0oyIAhcpn5wRSft-Zz7qUrOEh2yIvF0yoOvRKmWiao4HmPANBk32SbIpRnen-Ufq"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section: Surgical Concerns -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-3xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-headline text-3xl font-bold text-primary">FAQ Cirúrgico</h2>
+<p class="text-on-surface-variant mt-4">Perguntas comuns sobre a jornada para a recuperação.</p>
+</div>
+<div class="space-y-4">
+<details class="group bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<summary class="list-none flex justify-between items-center p-6 cursor-pointer hover:bg-surface-container-low transition-colors">
+<span class="font-semibold text-primary">Quanto tempo dura a recuperação da cirurgia robótica?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-sm text-on-surface-variant leading-relaxed">
+                            A maioria dos pacientes pode retornar a atividades leves em 48 a 72 horas. A recuperação completa geralmente ocorre entre 2 a 4 semanas, dependendo do procedimento específico e de fatores de saúde individuais.
+                        </div>
+</details>
+<details class="group bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<summary class="list-none flex justify-between items-center p-6 cursor-pointer hover:bg-surface-container-low transition-colors">
+<span class="font-semibold text-primary">A cirurgia robótica é segura?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-sm text-on-surface-variant leading-relaxed">
+                            A cirurgia robótica é altamente segura e frequentemente apresenta menores riscos de perda de sangue e infecção do que a cirurgia aberta tradicional. O sistema é inteiramente controlado pelo cirurgião e inclui diversos recursos de segurança.
+                        </div>
+</details>
+<details class="group bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<summary class="list-none flex justify-between items-center p-6 cursor-pointer hover:bg-surface-container-low transition-colors">
+<span class="font-semibold text-primary">Preciso de um encaminhamento para uma consulta?</span>
+<span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-sm text-on-surface-variant leading-relaxed">
+                            Embora aceitemos consultas diretas, muitos planos de saúde exigem um encaminhamento do seu médico de família. Entre em contato com nosso escritório para verificar os requisitos do seu plano específico.
+                        </div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f4f3f1] dark:bg-[#121412] w-full pt-16 pb-8 border-t border-outline-variant/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8">
+<div class="space-y-4">
+<a class="text-lg font-bold text-[#003461] dark:text-[#f4f3f1] font-headline" href="#">Dr. Matheus Barbosa</a>
+<p class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 leading-relaxed font-inter">
+                    Redefinindo o cuidado cirúrgico por meio de precisão, empatia e tecnologia avançada. Comprometido com sua saúde digestiva.
+                </p>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-primary dark:text-on-primary text-sm uppercase tracking-widest">Navegação</h4>
+<ul class="space-y-2">
+<li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="#">Início</a></li>
+<li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="#">Sobre</a></li>
+<li><a class="text-sm text-[#004b87] font-bold" href="#">Procedimentos</a></li>
+<li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="#">Contato</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-primary dark:text-on-primary text-sm uppercase tracking-widest">Recursos Médicos</h4>
+<ul class="space-y-2">
+<li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="#">Política de Privacidade</a></li>
+<li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="#">Termos de Serviço</a></li>
+<li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="#">Planos de Saúde</a></li>
+<li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="#">Info do Conselho Médico</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-primary dark:text-on-primary text-sm uppercase tracking-widest">Contato</h4>
+<div class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 space-y-2">
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">location_on</span> Centro Médico, Torre A, Sala 402</p>
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">call</span> +55 (11) 98765-4321</p>
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">mail</span> contato@drbarbosa.com</p>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-outline-variant/10 text-center">
+<p class="text-xs text-[#1a1c1a] dark:text-[#c2c6d1] opacity-50 font-inter">© 2024 Dr. Matheus Barbosa Carrijo. Todos os direitos reservados.</p>
+</div>
+</footer>
+</body></html>

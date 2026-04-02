@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Agendamentos | Dr. Matheus Carrijo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface": "#faf9f6",
+              "surface-container": "#efeeeb",
+              "surface-bright": "#faf9f6",
+              "error-container": "#ffdad6",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#ffb4a1",
+              "error": "#ba1a1a",
+              "on-tertiary-container": "#ffa189",
+              "surface-container-low": "#f4f3f1",
+              "on-background": "#1a1c1a",
+              "inverse-on-surface": "#f2f1ee",
+              "tertiary-container": "#80301b",
+              "on-primary": "#ffffff",
+              "surface-dim": "#dbdad7",
+              "tertiary": "#611a07",
+              "on-secondary-container": "#006e6e",
+              "on-tertiary-fixed-variant": "#7c2e19",
+              "on-tertiary-fixed": "#3c0800",
+              "on-surface-variant": "#424750",
+              "outline": "#727781",
+              "background": "#faf9f6",
+              "primary-fixed": "#d3e4ff",
+              "surface-tint": "#27609d",
+              "secondary": "#006a6a",
+              "on-primary-container": "#8abcff",
+              "on-surface": "#1a1c1a",
+              "on-secondary-fixed-variant": "#004f4f",
+              "on-secondary": "#ffffff",
+              "surface-variant": "#e3e2e0",
+              "secondary-container": "#90efef",
+              "secondary-fixed": "#93f2f2",
+              "inverse-surface": "#2f312f",
+              "on-primary-fixed-variant": "#004882",
+              "on-secondary-fixed": "#002020",
+              "secondary-fixed-dim": "#76d6d5",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#a3c9ff",
+              "surface-container-highest": "#e3e2e0",
+              "surface-container-high": "#e9e8e5",
+              "on-primary-fixed": "#001c38",
+              "inverse-primary": "#a3c9ff",
+              "primary-container": "#004b87",
+              "primary": "#003461",
+              "outline-variant": "#c2c6d1",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "tertiary-fixed": "#ffdbd2"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        background: rgba(250, 249, 246, 0.8);
+        backdrop-filter: blur(20px);
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#faf9f6]/80 dark:bg-[#1a1c1a]/80 backdrop-blur-md shadow-[0_20px_40px_rgba(0,52,97,0.06)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<span class="text-xl font-bold tracking-tighter text-[#003461] dark:text-[#f4f3f1] font-headline">Dr. Matheus Carrijo</span>
+<div class="hidden md:flex items-center space-x-8 font-manrope text-sm font-semibold tracking-tight">
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-80 hover:text-[#004b87] transition-colors duration-300" href="index.html">Início</a>
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-80 hover:text-[#004b87] transition-colors duration-300" href="sobre.html">Sobre</a>
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-80 hover:text-[#004b87] transition-colors duration-300" href="procedimentos.html">Procedimentos</a>
+<a class="text-[#004b87] border-b-2 border-[#004b87] pb-1" href="contato.html">Agendamentos</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-xl font-headline font-bold text-sm scale-95 active:scale-90 transition-transform shadow-lg">
+                Agendar Consulta
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20">
+<!-- Hero Section -->
+<header class="max-w-7xl mx-auto px-8 mb-16">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-end">
+<div>
+<span class="font-label text-xs font-bold tracking-[0.1em] text-secondary uppercase mb-4 block">Agendamento</span>
+<h1 class="font-headline text-5xl md:text-6xl font-extrabold text-on-surface tracking-tight leading-[1.1]">
+                        Inicie sua jornada para o <span class="text-primary">Bem-Estar.</span>
+</h1>
+</div>
+<div class="pb-2">
+<p class="text-body-lg text-on-surface-variant leading-relaxed max-w-md">
+                        Nossa abordagem clínica combina precisão cirúrgica com um atendimento humanizado. Agende sua consulta ou visite nossas instalações.
+                    </p>
+</div>
+</div>
+</header>
+<!-- Main Content Area: Bento Grid Layout -->
+<section class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Booking Form Card (Column 1-7) -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-8 md:p-12 rounded-xl shadow-[0_20px_40px_rgba(0,52,97,0.06)]">
+<h2 class="font-headline text-2xl font-bold text-primary mb-8">Solicitação de Agendamento</h2>
+<div class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label text-xs font-semibold text-on-surface-variant ml-1 uppercase">Nome Completo</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant/50">person</span>
+<input class="w-full bg-surface-container-highest border-none rounded-lg p-4 pl-12 focus:ring-2 focus:ring-primary/40 transition-all outline-none text-on-surface" placeholder="João Silva" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs font-semibold text-on-surface-variant ml-1 uppercase">Endereço de E-mail</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant/50">mail</span>
+<input class="w-full bg-surface-container-highest border-none rounded-lg p-4 pl-12 focus:ring-2 focus:ring-primary/40 transition-all outline-none text-on-surface" placeholder="joao@exemplo.com" type="email"/>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label text-xs font-semibold text-on-surface-variant ml-1 uppercase">Número de Telefone</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant/50">call</span>
+<input class="w-full bg-surface-container-highest border-none rounded-lg p-4 pl-12 focus:ring-2 focus:ring-primary/40 transition-all outline-none text-on-surface" placeholder="+55 11 99999-9999" type="tel"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs font-semibold text-on-surface-variant ml-1 uppercase">Data Preferencial</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant/50">event</span>
+<input class="w-full bg-surface-container-highest border-none rounded-lg p-4 pl-12 focus:ring-2 focus:ring-primary/40 transition-all outline-none text-on-surface" type="date"/>
+</div>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs font-semibold text-on-surface-variant ml-1 uppercase">Mensagem / Sintomas</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-4 text-on-surface-variant/50">description</span>
+<textarea class="w-full bg-surface-container-highest border-none rounded-lg p-4 pl-12 focus:ring-2 focus:ring-primary/40 transition-all outline-none text-on-surface resize-none" placeholder="Como podemos ajudá-lo hoje?" rows="4"></textarea>
+</div>
+</div>
+<button class="w-full py-4 bg-gradient-to-r from-primary to-primary-container text-on-primary font-headline font-bold rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.01] active:scale-[0.99] transition-all flex items-center justify-center gap-2" type="submit">
+                        Confirmar Solicitação
+                        <span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</div>
+<!-- Side Information Column (Column 8-12) -->
+<div class="lg:col-span-5 space-y-8">
+<!-- Contact Direct Card -->
+<div class="bg-surface-container-low p-8 rounded-xl space-y-6">
+<h3 class="font-headline text-xl font-bold text-primary">Contato Direto</h3>
+<div class="space-y-4">
+<a class="flex items-center gap-4 group" href="https://wa.me/5511987654321">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-secondary/20 transition-all group-hover:border-secondary">
+<img alt="Dr. Matheus Carrijo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uh-r-PcgZ02BrCklpBkcKnOma6Ub5OrPvk4DefoC-MJoGewfoTH7ejkG5INg-jW_YSgY3z484xaMSL9T6x8xScGcBURA38x-f1QoPwHGJE-6hEigBg7oj9J4IWTlsYdp7JopgnMxL_2CoAFBoTrHi9Jw8jaUALBTFhfX69et-JeOwXhISZ3JzOo19jGKHABUOARijOEwwV7nJruVieTXCrHkQ8uXFK5JXAvCsLMQgZLdwIt6GL6YHGD6HYECrvMxZdX4LSWSuuW9g"/>
+</div>
+<div>
+<p class="font-label text-xs font-bold text-on-surface-variant">WHATSAPP</p>
+<p class="font-body text-sm font-semibold">+55 (11) 98765-4321</p>
+</div>
+</a>
+<a class="flex items-center gap-4 group" href="mailto:contato@drmatheus.com">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary/20 transition-all group-hover:border-primary">
+<img alt="Dr. Matheus Carrijo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uh-r-PcgZ02BrCklpBkcKnOma6Ub5OrPvk4DefoC-MJoGewfoTH7ejkG5INg-jW_YSgY3z484xaMSL9T6x8xScGcBURA38x-f1QoPwHGJE-6hEigBg7oj9J4IWTlsYdp7JopgnMxL_2CoAFBoTrHi9Jw8jaUALBTFhfX69et-JeOwXhISZ3JzOo19jGKHABUOARijOEwwV7nJruVieTXCrHkQ8uXFK5JXAvCsLMQgZLdwIt6GL6YHGD6HYECrvMxZdX4LSWSuuW9g"/>
+</div>
+<div>
+<p class="font-label text-xs font-bold text-on-surface-variant">ENDEREÇO DE E-MAIL</p>
+<p class="font-body text-sm font-semibold">contato@drmatheus.com</p>
+</div>
+</a>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-highest rounded-full flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<p class="font-label text-xs font-bold text-on-surface-variant">HORÁRIO DE ATENDIMENTO</p>
+<p class="font-body text-sm font-semibold">Seg - Sex: 08:00 - 19:00</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Insurance Card -->
+<div class="bg-secondary-container/20 p-8 rounded-xl">
+<h3 class="font-headline text-xl font-bold text-secondary mb-6">Convênios Parceiros</h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-3 rounded-lg flex items-center justify-center grayscale hover:grayscale-0 transition-all cursor-pointer">
+<span class="font-bold text-on-surface-variant text-sm">BRADESCO</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg flex items-center justify-center grayscale hover:grayscale-0 transition-all cursor-pointer">
+<span class="font-bold text-on-surface-variant text-sm">SULAMÉRICA</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg flex items-center justify-center grayscale hover:grayscale-0 transition-all cursor-pointer">
+<span class="font-bold text-on-surface-variant text-sm">UNIMED</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg flex items-center justify-center grayscale hover:grayscale-0 transition-all cursor-pointer">
+<span class="font-bold text-on-surface-variant text-sm">PORTO SEGURO</span>
+</div>
+</div>
+<p class="mt-4 text-[10px] text-on-surface-variant opacity-60 text-center font-label">CONSULTE A COBERTURA DO SEU PLANO ESPECÍFICO COM NOSSA EQUIPE.</p>
+</div>
+</div>
+</section>
+<!-- Location Section: Clinics Carousel -->
+<section class="max-w-7xl mx-auto px-8 mt-20 relative group">
+    <div class="flex items-center justify-between mb-8">
+        <div>
+            <h2 class="font-headline text-3xl font-extrabold text-primary tracking-tight">Nossas Unidades</h2>
+            <p class="text-on-surface-variant mt-2">Escolha a unidade mais próxima de você para um atendimento especializado.</p>
+        </div>
+        <div class="flex gap-2">
+            <button onclick="document.getElementById('clinic-carousel').scrollBy({left: -400, behavior: 'smooth'})" class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-primary hover:text-white transition-all shadow-sm">
+                <span class="material-symbols-outlined">chevron_left</span>
+            </button>
+            <button onclick="document.getElementById('clinic-carousel').scrollBy({left: 400, behavior: 'smooth'})" class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-primary hover:text-white transition-all shadow-sm">
+                <span class="material-symbols-outlined">chevron_right</span>
+            </button>
+        </div>
+    </div>
+
+    <div id="clinic-carousel" class="flex gap-6 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-8">
+        <!-- Clinic Card 1 -->
+        <div class="min-w-[300px] md:min-w-[400px] snap-start bg-surface-container-low rounded-2xl overflow-hidden border border-outline-variant/10 shadow-md hover:shadow-xl transition-all">
+            <div class="h-48 relative overflow-hidden">
+                <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800" alt="St Conde Dos Arcos">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <p class="text-xs font-bold uppercase tracking-wider opacity-80">Unidade</p>
+                    <h3 class="font-headline text-xl font-bold">St Conde Dos Arcos</h3>
+                </div>
+            </div>
+            <div class="p-6 space-y-4">
+                <div class="flex gap-3">
+                    <span class="material-symbols-outlined text-secondary shrink-0">location_on</span>
+                    <p class="text-sm text-on-surface-variant leading-tight">Avenida Diamantes Esq Com Mucuri Qd 2A, S/N - St Conde Dos Arcos, Aparecida De Goiania - GO</p>
+                </div>
+                <a href="https://maps.google.com/?q=Avenida+Diamantes+Esq+Com+Mucuri+Qd+2A+Aparecida+De+Goiania" target="_blank" class="inline-flex items-center gap-2 text-primary text-sm font-bold hover:gap-3 transition-all">
+                    Ver no Google Maps <span class="material-symbols-outlined text-sm">north_east</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Clinic Card 2 -->
+        <div class="min-w-[300px] md:min-w-[400px] snap-start bg-surface-container-low rounded-2xl overflow-hidden border border-outline-variant/10 shadow-md hover:shadow-xl transition-all">
+            <div class="h-48 relative overflow-hidden">
+                <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=800" alt="Residencial Jardim E">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <p class="text-xs font-bold uppercase tracking-wider opacity-80">Unidade</p>
+                    <h3 class="font-headline text-xl font-bold">Residencial Jardim E</h3>
+                </div>
+            </div>
+            <div class="p-6 space-y-4">
+                <div class="flex gap-3">
+                    <span class="material-symbols-outlined text-secondary shrink-0">location_on</span>
+                    <p class="text-sm text-on-surface-variant leading-tight">Avenida Galdino Moreira De Souza, 1230 - Residencial Jardim E, Uruacu - GO</p>
+                </div>
+                <a href="https://maps.google.com/?q=Avenida+Galdino+Moreira+De+Souza+1230+Uruacu" target="_blank" class="inline-flex items-center gap-2 text-primary text-sm font-bold hover:gap-3 transition-all">
+                    Ver no Google Maps <span class="material-symbols-outlined text-sm">north_east</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Clinic Card 3 -->
+        <div class="min-w-[300px] md:min-w-[400px] snap-start bg-surface-container-low rounded-2xl overflow-hidden border border-outline-variant/10 shadow-md hover:shadow-xl transition-all">
+            <div class="h-48 relative overflow-hidden">
+                <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1504439468489-c8920d796a29?auto=format&fit=crop&q=80&w=800" alt="Elite">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <p class="text-xs font-bold uppercase tracking-wider opacity-80">Unidade</p>
+                    <h3 class="font-headline text-xl font-bold">Elite</h3>
+                </div>
+            </div>
+            <div class="p-6 space-y-4">
+                <div class="flex gap-3">
+                    <span class="material-symbols-outlined text-secondary shrink-0">location_on</span>
+                    <p class="text-sm text-on-surface-variant leading-tight">Rua 2 Qd 4 Lt 5, S/N - Elite, Edeia - GO</p>
+                </div>
+                <a href="https://maps.google.com/?q=Rua+2+Qd+4+Lt+5+Edeia" target="_blank" class="inline-flex items-center gap-2 text-primary text-sm font-bold hover:gap-3 transition-all">
+                    Ver no Google Maps <span class="material-symbols-outlined text-sm">north_east</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Clinic Card 4 -->
+        <div class="min-w-[300px] md:min-w-[400px] snap-start bg-surface-container-low rounded-2xl overflow-hidden border border-outline-variant/10 shadow-md hover:shadow-xl transition-all">
+            <div class="h-48 relative overflow-hidden">
+                <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&q=80&w=800" alt="Vila Popular">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <p class="text-xs font-bold uppercase tracking-wider opacity-80">Unidade</p>
+                    <h3 class="font-headline text-xl font-bold">Vila Popular</h3>
+                </div>
+            </div>
+            <div class="p-6 space-y-4">
+                <div class="flex gap-3">
+                    <span class="material-symbols-outlined text-secondary shrink-0">location_on</span>
+                    <p class="text-sm text-on-surface-variant leading-tight">Rua 3, S/N - Vila Popular, Sao Luis De Montes Belos - GO</p>
+                </div>
+                <a href="https://maps.google.com/?q=Rua+3+Vila+Popular+Sao+Luis+De+Montes+Belos" target="_blank" class="inline-flex items-center gap-2 text-primary text-sm font-bold hover:gap-3 transition-all">
+                    Ver no Google Maps <span class="material-symbols-outlined text-sm">north_east</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-[#f4f3f1] dark:bg-[#121412] w-full pt-16 pb-8 border-t border-outline-variant/10">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8">
+        <div class="space-y-4">
+            <a class="text-lg font-bold text-[#003461] dark:text-[#f4f3f1] font-headline" href="index.html">Dr. Matheus Carrijo</a>
+            <p class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 leading-relaxed font-inter">
+                Redefinindo o cuidado cirúrgico por meio de precisão, empatia e tecnologia avançada. Comprometido com sua saúde digestiva e bem-estar integral.
+            </p>
+        </div>
+        <div class="space-y-4">
+            <h4 class="font-bold text-primary dark:text-on-primary text-sm uppercase tracking-widest">Navegação</h4>
+            <ul class="space-y-2">
+                <li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="index.html">Início</a></li>
+                <li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="sobre.html">Sobre</a></li>
+                <li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="procedimentos.html">Procedimentos</a></li>
+                <li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="contato.html">Agendamentos</a></li>
+            </ul>
+        </div>
+        <div class="space-y-4">
+            <h4 class="font-bold text-primary dark:text-on-primary text-sm uppercase tracking-widest">Recursos & Legal</h4>
+            <ul class="space-y-2">
+                <li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="planos.html">Convênios Aceitos</a></li>
+                <li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="privacidade.html">Política de Privacidade</a></li>
+                <li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="termos.html">Termos de Serviço</a></li>
+                <li><a class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] underline decoration-2 underline-offset-4 transition-all" href="#">Informações do CRM</a></li>
+            </ul>
+        </div>
+        <div class="space-y-4">
+            <h4 class="font-bold text-primary dark:text-on-primary text-sm uppercase tracking-widest">Contato</h4>
+            <div class="text-sm text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 space-y-2">
+                <p class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">location_on</span> Av. Paulista, 1000 - São Paulo, SP</p>
+                <p class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">call</span> +55 (11) 9999-9999</p>
+                <p class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">mail</span> contato@drmatheuscarrijo.com</p>
+            </div>
+            <div class="flex gap-4 pt-2">
+                <span class="material-symbols-outlined text-primary dark:text-[#f4f3f1] cursor-pointer hover:opacity-80 transition-opacity">share</span>
+                <span class="material-symbols-outlined text-primary dark:text-[#f4f3f1] cursor-pointer hover:opacity-80 transition-opacity">public</span>
+            </div>
+        </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-outline-variant/10 text-center">
+        <p class="text-xs text-[#1a1c1a] dark:text-[#c2c6d1] opacity-50 font-inter">© 2024 Dr. Matheus Carrijo. Todos os direitos reservados. CRM 22222 - GO | RQE 17134 | RQE 15277 | RQE 20290</p>
+    </div>
+</footer>
+</body></html>

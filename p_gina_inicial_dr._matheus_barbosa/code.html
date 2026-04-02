@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dr. Matheus Barbosa - Cirurgião do Aparelho Digestivo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface": "#faf9f6",
+              "surface-container": "#efeeeb",
+              "surface-bright": "#faf9f6",
+              "error-container": "#ffdad6",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#ffb4a1",
+              "error": "#ba1a1a",
+              "on-tertiary-container": "#ffa189",
+              "surface-container-low": "#f4f3f1",
+              "on-background": "#1a1c1a",
+              "inverse-on-surface": "#f2f1ee",
+              "tertiary-container": "#80301b",
+              "on-primary": "#ffffff",
+              "surface-dim": "#dbdad7",
+              "tertiary": "#611a07",
+              "on-secondary-container": "#006e6e",
+              "on-tertiary-fixed-variant": "#7c2e19",
+              "on-tertiary-fixed": "#3c0800",
+              "on-surface-variant": "#424750",
+              "outline": "#727781",
+              "background": "#faf9f6",
+              "primary-fixed": "#d3e4ff",
+              "surface-tint": "#27609d",
+              "secondary": "#006a6a",
+              "on-primary-container": "#8abcff",
+              "on-surface": "#1a1c1a",
+              "on-secondary-fixed-variant": "#004f4f",
+              "on-secondary": "#ffffff",
+              "surface-variant": "#e3e2e0",
+              "secondary-container": "#90efef",
+              "secondary-fixed": "#93f2f2",
+              "inverse-surface": "#2f312f",
+              "on-primary-fixed-variant": "#004882",
+              "on-secondary-fixed": "#002020",
+              "secondary-fixed-dim": "#76d6d5",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#a3c9ff",
+              "surface-container-highest": "#e3e2e0",
+              "surface-container-high": "#e9e8e5",
+              "on-primary-fixed": "#001c38",
+              "inverse-primary": "#a3c9ff",
+              "primary-container": "#004b87",
+              "primary": "#003461",
+              "outline-variant": "#c2c6d1",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "tertiary-fixed": "#ffdbd2"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-nav {
+            background: rgba(250, 249, 246, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-white">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-[#faf9f6]/80 dark:bg-[#1a1c1a]/80 backdrop-blur-md shadow-[0_20px_40px_rgba(0,52,97,0.06)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<span class="text-xl font-bold tracking-tighter text-[#003461] dark:text-[#f4f3f1] font-headline">Dr. Matheus Barbosa</span>
+<div class="hidden md:flex items-center space-gap-8 gap-x-8 font-manrope text-sm font-semibold tracking-tight">
+<a class="text-[#004b87] border-b-2 border-[#004b87] pb-1 transition-colors duration-300" href="#">Início</a>
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-80 hover:text-[#004b87] transition-colors duration-300" href="#about">Sobre</a>
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-80 hover:text-[#004b87] transition-colors duration-300" href="#procedures">Procedimentos</a>
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-80 hover:text-[#004b87] transition-colors duration-300" href="#appointments">Agendamentos</a>
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-80 hover:text-[#004b87] transition-colors duration-300" href="#contact">Contato</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-6 py-2.5 rounded-full text-sm font-semibold scale-95 active:scale-90 transition-transform shadow-lg shadow-primary/20">
+            Agendar Consulta
+        </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center pt-20 overflow-hidden">
+<div class="max-w-7xl mx-auto px-8 w-full grid md:grid-cols-2 gap-12 items-center">
+<div class="relative z-10 space-y-8">
+<span class="inline-block px-4 py-1.5 bg-secondary-container/30 text-secondary font-label text-[10px] uppercase tracking-widest font-bold rounded-full">Especialista em Aparelho Digestivo</span>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold text-on-surface leading-[1.1] tracking-tight">
+                Cuidado Especializado e <span class="text-primary">Humanizado</span> na Saúde Digestiva.
+            </h1>
+<p class="text-lg text-on-surface-variant max-w-lg leading-relaxed">
+                Aliando precisão cirúrgica a um atendimento personalizado para garantir que sua recuperação seja o mais confortável e eficiente possível.
+            </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-xl font-bold shadow-xl shadow-primary/10 transition-transform hover:-translate-y-1">
+                    Agendar Avaliação
+                </button>
+<button class="px-8 py-4 rounded-xl font-bold text-primary hover:bg-surface-container-high transition-colors">
+                    Saiba Mais
+                </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-20 -right-20 w-96 h-96 bg-secondary-container/20 rounded-full blur-3xl"></div>
+<div class="relative rounded-2xl overflow-hidden shadow-2xl z-10 aspect-[4/5] transform md:rotate-2">
+<img alt="Dr. Matheus Barbosa" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uh-r-PcgZ02BrCklpBkcKnOma6Ub5OrPvk4DefoC-MJoGewfoTH7ejkG5INg-jW_YSgY3z484xaMSL9T6x8xScGcBURA38x-f1QoPwHGJE-6hEigBg7oj9J4IWTlsYdp7JopgnMxL_2CoAFBoTrHi9Jw8jaUALBTFhfX69et-JeOwXhISZ3JzOo19jGKHABUOARijOEwwV7nJruVieTXCrHkQ8uXFK5JXAvCsLMQgZLdwIt6GL6YHGD6HYECrvMxZdX4LSWSuuW9g"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-6 rounded-2xl shadow-xl z-20 hidden md:block border border-outline-variant/10">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="verified">verified</span>
+</div>
+<div>
+<p class="text-sm font-bold font-headline">Excelência Certificada</p>
+<p class="text-xs text-on-surface-variant">Cirurgião Especialista Registrado</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Specialization Highlights -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid md:grid-cols-3 gap-8">
+<div class="p-8 bg-surface-container-lowest rounded-xl space-y-4 hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="emergency">emergency</span>
+<h3 class="text-xl font-headline font-bold">Cirurgia Gastrointestinal</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Técnicas avançadas minimamente invasivas para condições complexas e distúrbios digestivos.</p>
+</div>
+<div class="p-8 bg-surface-container-lowest rounded-xl space-y-4 hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="health_metrics">health_metrics</span>
+<h3 class="text-xl font-headline font-bold">Oncologia Digestiva</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Intervenção cirúrgica especializada para tumores gastrointestinais com alta precisão.</p>
+</div>
+<div class="p-8 bg-surface-container-lowest rounded-xl space-y-4 hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="clinical_notes">clinical_notes</span>
+<h3 class="text-xl font-headline font-bold">Diagnóstico de Precisão</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Utilização de tecnologia de ponta para o diagnóstico preciso de patologias digestivas.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Intro / About Section -->
+<section class="py-32 overflow-hidden" id="about">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid md:grid-cols-2 gap-20 items-center">
+<div class="order-2 md:order-1 relative">
+<div class="absolute inset-0 bg-primary/5 -rotate-3 rounded-3xl"></div>
+<img alt="Equipamento médico moderno" class="relative rounded-3xl shadow-lg z-10 w-full aspect-square object-cover" data-alt="Sala de cirurgia moderna e tecnológica com equipamentos avançados" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ2WMZOyxsf8QxYESMC8sSvLDNKAls337LgjpYEceS8Qy7dfcvQHBlpMv01neAH6wQr1rvDsZC7hkADSLXNTOeT22FFl4eqxTI0QAWCpfEGTqdQOhisqRBuKsxD1vMBkzvxZRLAVGuDm65FVKrESKhnKPsIOyXIuXt-TOELMEkKrgh7cHyYwOq1r7Ae4BI6MZ_O_i-Ig8U_kYQ78YK4V_VW_VAEUd9yiVHlofVFjwqcfYZiem9O_gx5nLEdxBg4DZrgCU4N_K2ppCX"/>
+</div>
+<div class="order-1 md:order-2 space-y-6">
+<h4 class="text-secondary font-label font-bold tracking-[0.2em] text-xs uppercase">O Cirurgião</h4>
+<h2 class="text-4xl font-headline font-bold text-primary">Confiança através de Experiência e Empatia</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                    Com anos de dedicação à saúde digestiva, o Dr. Matheus Barbosa une excelência técnica à crença fundamental na medicina humanizada. 
+                </p>
+<p class="text-on-surface-variant leading-relaxed">
+                    Cada procedimento é precedido por uma escuta clínica profunda, garantindo que os pacientes compreendam sua jornada e se sintam apoiados em cada etapa do processo cirúrgico.
+                </p>
+<div class="pt-6 space-y-4">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-medium">Especialização em Laparoscopia Avançada</span>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-medium">Membro da Sociedade Brasileira de Cirurgia Digestiva</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Procedures - Bento Grid -->
+<section class="py-32 bg-surface-container-low" id="procedures">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-16 text-center">
+<h2 class="text-4xl font-headline font-extrabold mb-4">Principais Procedimentos</h2>
+<div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Large Card -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-2xl p-8 flex flex-col justify-between min-h-[400px] border border-outline-variant/5">
+<div class="max-w-md space-y-4">
+<span class="px-3 py-1 bg-secondary/10 text-secondary rounded-full text-xs font-bold font-label tracking-wider uppercase">Controle de Peso Avançado</span>
+<h3 class="text-3xl font-headline font-bold">Cirurgia Bariátrica</h3>
+<p class="text-on-surface-variant leading-relaxed">Soluções transformadoras para a saúde metabólica utilizando as mais recentes técnicas laparoscópicas e robóticas para resultados sustentáveis.</p>
+<ul class="space-y-2 pt-4">
+<li class="flex items-center gap-2 text-sm"><span class="material-symbols-outlined text-xs text-secondary" data-icon="arrow_forward">arrow_forward</span> Bypass Gástrico</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-symbols-outlined text-xs text-secondary" data-icon="arrow_forward">arrow_forward</span> Gastrectomia Vertical (Sleeve)</li>
+</ul>
+</div>
+<div class="mt-8 flex justify-end">
+<img class="w-48 h-48 rounded-2xl object-cover" data-alt="Sala de consulta profissional em clínica médica moderna" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCF0cAOmFerQvc2e4smQ2_oWp7pVj15QIkvIfZP9OkXBAu0X8uHGks1W6SP4xJqZcOVtm7p-VXxdXfLzCiztBlyUnqB7YeXBt4ym9ZUi0V4UPFe8KstKUIGekKDGLytJAD8inlmUGcx4sWqsuV8BMr94MPflxuMSRebwlmlKXCWfDrBYu1Grz3ZgDL_W77n0M8TQSbs-ObXdc4gl0jojcc67tJYh1gPEfU-qvl2gJxZ-aa4--VP5eFhMVerF6BH7gCFql-WsoEvrgEu"/>
+</div>
+</div>
+<!-- Tall Card -->
+<div class="bg-secondary text-on-secondary rounded-2xl p-8 flex flex-col justify-between border border-secondary">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-5xl" data-icon="visibility">visibility</span>
+<h3 class="text-2xl font-headline font-bold">Endoscopia</h3>
+<p class="text-secondary-fixed opacity-90 text-sm leading-relaxed">Exame preciso do trato digestivo superior com imagens de alta definição para detecção precoce e tratamento.</p>
+</div>
+<button class="w-full py-4 border border-secondary-container rounded-xl font-bold hover:bg-white/10 transition-colors">
+                    Ver Detalhes
+                </button>
+</div>
+<!-- Small Card 1 -->
+<div class="bg-primary text-on-primary rounded-2xl p-8 space-y-4 flex flex-col justify-center text-center">
+<h3 class="text-2xl font-headline font-bold">Colonoscopia</h3>
+<p class="text-on-primary-container text-sm leading-relaxed">Rastreamento preventivo e intervenção terapêutica para a saúde colorretal e prevenção do câncer.</p>
+<div class="pt-4">
+<span class="material-symbols-outlined text-4xl" data-icon="biotech">biotech</span>
+</div>
+</div>
+<!-- Bottom Full Width / Content Card -->
+<div class="md:col-span-2 bg-[#004b87] text-white rounded-2xl p-10 flex items-center justify-between group cursor-pointer overflow-hidden relative">
+<div class="relative z-10 space-y-4">
+<h3 class="text-3xl font-headline font-bold">Hérnia e Vesícula</h3>
+<p class="max-w-md text-primary-fixed-dim">Procedimentos rotineiros, porém críticos, realizados com foco no tempo mínimo de recuperação e excelência estética.</p>
+<div class="flex items-center gap-2 text-secondary-fixed font-bold">
+                        Explorar todos os procedimentos <span class="material-symbols-outlined">trending_flat</span>
+</div>
+</div>
+<div class="absolute right-0 bottom-0 opacity-10 transform translate-x-10 translate-y-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[200px]" data-icon="medical_services">medical_services</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Him -->
+<section class="py-32">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<h2 class="text-4xl font-headline font-bold text-primary">Por que escolher um cuidado digestivo especializado?</h2>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="precision_manufacturing">precision_manufacturing</span>
+</div>
+<div>
+<h4 class="text-lg font-bold font-headline mb-2">Excelência Técnica</h4>
+<p class="text-on-surface-variant text-sm">Experiência focada exclusivamente no aparelho digestivo permite resultados superiores e menores taxas de complicação.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</div>
+<div>
+<h4 class="text-lg font-bold font-headline mb-2">Recuperação Humanizada</h4>
+<p class="text-on-surface-variant text-sm">Tratamos pessoas, não apenas condições. Cada plano de recuperação é adaptado ao seu estilo de vida e necessidades pessoais.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="timeline">timeline</span>
+</div>
+<div>
+<h4 class="text-lg font-bold font-headline mb-2">Tecnologia Moderna</h4>
+<p class="text-on-surface-variant text-sm">Acesso a robótica cirúrgica de última geração e equipamentos endoscópicos de alta definição.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative bg-surface-container-low rounded-[2.5rem] p-12 overflow-hidden">
+<div class="relative z-10">
+<div class="bg-surface-container-lowest p-8 rounded-3xl shadow-xl">
+<p class="text-2xl font-headline font-medium italic text-primary leading-snug">"A cirurgia é mais do que um ato técnico; é a restauração da qualidade de vida e da esperança para o paciente."</p>
+<div class="mt-8 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center overflow-hidden">
+<img alt="Dr. Matheus Barbosa" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uh-r-PcgZ02BrCklpBkcKnOma6Ub5OrPvk4DefoC-MJoGewfoTH7ejkG5INg-jW_YSgY3z484xaMSL9T6x8xScGcBURA38x-f1QoPwHGJE-6hEigBg7oj9J4IWTlsYdp7JopgnMxL_2CoAFBoTrHi9Jw8jaUALBTFhfX69et-JeOwXhISZ3JzOo19jGKHABUOARijOEwwV7nJruVieTXCrHkQ8uXFK5JXAvCsLMQgZLdwIt6GL6YHGD6HYECrvMxZdX4LSWSuuW9g"/>
+</div>
+<div>
+<p class="font-bold">Dr. Matheus Barbosa Carrijo</p>
+<p class="text-xs text-on-surface-variant">Cirurgião Chefe</p>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="text-3xl font-headline font-bold text-center mb-16">Experiências dos Pacientes</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="p-8 bg-surface-container-lowest rounded-2xl border border-outline-variant/10 flex flex-col justify-between">
+<div>
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-6">"O atendimento humanizado que recebi do Dr. Matheus mudou minha perspectiva sobre cirurgia. Ele explicou tudo claramente e a recuperação foi mais rápida do que eu esperava."</p>
+</div>
+<p class="font-bold text-sm">— Ricardo Silva</p>
+</div>
+<div class="p-8 bg-surface-container-lowest rounded-2xl border border-outline-variant/10 flex flex-col justify-between">
+<div>
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-6">"Excelência em cada detalhe. Desde a primeira consulta até o acompanhamento pós-operatório, a atenção e o profissionalismo foram impecáveis."</p>
+</div>
+<p class="font-bold text-sm">— Helena Martins</p>
+</div>
+<div class="p-8 bg-surface-container-lowest rounded-2xl border border-outline-variant/10 flex flex-col justify-between">
+<div>
+<div class="flex text-secondary mb-4">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-6">"Escolher o Dr. Matheus para minha cirurgia bariátrica foi a melhor decisão para minha saúde. Um profissional altamente qualificado que realmente se importa com seus pacientes."</p>
+</div>
+<p class="font-bold text-sm">— Carlos Eduardo</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Appointment CTA -->
+<section class="py-24" id="appointments">
+<div class="max-w-5xl mx-auto px-8">
+<div class="bg-primary-container rounded-[2rem] p-12 md:p-20 text-center space-y-8 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+<div class="relative z-10">
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold text-white">Pronto para priorizar sua saúde?</h2>
+<p class="text-primary-fixed-dim text-lg max-w-2xl mx-auto">
+                    Agende uma avaliação especializada hoje e dê o primeiro passo para uma vida mais saudável com uma equipe que valoriza seu bem-estar.
+                </p>
+<div class="pt-8 flex flex-wrap justify-center gap-4">
+<button class="bg-white text-primary px-10 py-5 rounded-2xl font-bold text-lg shadow-2xl transition-transform hover:scale-105 active:scale-95">
+                        Agendar Online Agora
+                    </button>
+<button class="bg-primary text-white border border-primary-fixed/20 px-10 py-5 rounded-2xl font-bold text-lg hover:bg-primary/80 transition-colors">
+                        Agendar via WhatsApp
+                    </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#f4f3f1] dark:bg-[#121412] w-full pt-16 pb-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto px-8">
+<div class="space-y-4">
+<span class="text-lg font-bold text-[#003461] dark:text-[#f4f3f1] font-headline">Dr. Matheus Barbosa</span>
+<p class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 font-inter text-sm leading-relaxed">
+                Dedicado a fornecer o mais alto padrão de cuidado cirúrgico em saúde digestiva através da inovação e empatia.
+            </p>
+</div>
+<div class="space-y-4">
+<h4 class="font-headline font-bold text-primary">Links Rápidos</h4>
+<div class="flex flex-col space-y-2">
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] transition-opacity underline decoration-2 underline-offset-4" href="#">Política de Privacidade</a>
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] transition-opacity underline decoration-2 underline-offset-4" href="#">Termos de Serviço</a>
+<a class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 hover:text-[#004b87] transition-opacity underline decoration-2 underline-offset-4" href="#">Convênios Aceitos</a>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="font-headline font-bold text-primary">Localização</h4>
+<div class="w-full h-32 bg-surface-container-high rounded-xl overflow-hidden">
+<div class="w-full h-full flex items-center justify-center bg-outline-variant/20" data-location="São Paulo, Brazil">
+<span class="material-symbols-outlined text-outline" data-icon="map">map</span>
+</div>
+</div>
+<p class="text-xs text-on-surface-variant font-medium">Av. Paulista, 1000 - São Paulo, SP</p>
+</div>
+<div class="space-y-4">
+<h4 class="font-headline font-bold text-primary">Contato</h4>
+<p class="text-sm opacity-70 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="call">call</span> +55 (11) 9999-9999
+            </p>
+<p class="text-sm opacity-70 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="mail">mail</span> contato@drmatheusbarbosa.com
+            </p>
+<div class="flex gap-4 pt-2">
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="share">share</span>
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="public">public</span>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-outline-variant/10 text-center">
+<p class="text-[#1a1c1a] dark:text-[#c2c6d1] opacity-70 text-sm font-inter">© 2024 Dr. Matheus Barbosa Carrijo. Todos os direitos reservados.</p>
+</div>
+</footer>
+</body></html>

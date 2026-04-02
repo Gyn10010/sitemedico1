@@ -1,0 +1,4 @@
+.gemini/
+.tmp/
+tmp/
+# Removed image exclusions to allow site assets to be uploaded
